@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#bfc8ce",
+                    "tertiary": "#5f3300",
+                    "surface-variant": "#e1e3e5",
+                    "surface-container": "#eceef1",
+                    "on-tertiary-fixed-variant": "#6b3b02",
+                    "on-secondary-container": "#58676d",
+                    "tertiary-container": "#7c4911",
+                    "primary-fixed": "#c1e8ff",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb877",
+                    "on-secondary-fixed-variant": "#3b494f",
+                    "primary": "#00435a",
+                    "secondary-fixed-dim": "#bac9d0",
+                    "on-error-container": "#93000a",
+                    "on-background": "#191c1e",
+                    "on-tertiary": "#ffffff",
+                    "surface-dim": "#d8dadd",
+                    "inverse-primary": "#8dcff2",
+                    "primary-fixed-dim": "#8dcff2",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#f8f9fc",
+                    "background": "#f8f9fc",
+                    "secondary-container": "#d6e5ec",
+                    "outline": "#70787e",
+                    "surface-container-low": "#f2f4f6",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#ffdcc0",
+                    "secondary": "#536167",
+                    "surface-tint": "#176684",
+                    "surface-container-highest": "#e1e3e5",
+                    "surface": "#f8f9fc",
+                    "inverse-on-surface": "#eff1f3",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#2e3133",
+                    "on-tertiary-container": "#ffbd81",
+                    "on-primary-fixed-variant": "#004d66",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#005c7a",
+                    "on-secondary-fixed": "#101d23",
+                    "surface-container-high": "#e6e8eb",
+                    "on-tertiary-fixed": "#2d1600",
+                    "error": "#ba1a1a",
+                    "on-surface": "#191c1e",
+                    "on-surface-variant": "#40484d",
+                    "on-primary-container": "#90d3f5",
+                    "secondary-fixed": "#d6e5ec",
+                    "on-primary-fixed": "#001e2b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-nav {
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+        .editorial-asymmetry {
+            margin-left: clamp(1rem, 5vw, 4rem);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<header class="fixed top-0 w-full z-50 bg-[#f8f9fc]/80 dark:bg-[#191c1e]/80 backdrop-blur-xl">
+<nav class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#00435a] dark:text-[#8dcff2]" style="font-size: 28px;">school</span>
+<span class="text-2xl font-black text-[#00435a] dark:text-[#8dcff2] tracking-tighter font-headline">Scholarly Horizon</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#00435a] dark:text-[#8dcff2] font-bold border-b-2 border-[#c1e8ff] transition-colors duration-300" href="#">Home</a>
+<a class="text-[#191c1e]/70 dark:text-[#e1e3e5]/70 font-medium hover:text-[#005c7a] dark:hover:text-[#c1e8ff] transition-colors duration-300" href="#">Courses</a>
+<a class="text-[#191c1e]/70 dark:text-[#e1e3e5]/70 font-medium hover:text-[#005c7a] dark:hover:text-[#c1e8ff] transition-colors duration-300" href="#">Contact</a>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-xl font-bold active:scale-95 transition-transform">Get Started</button>
+</div>
+<button class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main class="pt-24 pb-12">
+<section class="relative px-6 py-12 md:py-24 overflow-hidden">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 z-10">
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold tracking-tighter text-primary leading-[1.1] mb-6">
+                        Master Your Future
+                    </h1>
+<div class="editorial-asymmetry">
+<p class="text-lg md:text-xl text-on-surface-variant max-w-xl mb-10 leading-relaxed">
+                            Experience the Academic Atelier. Our bespoke courses combine intellectual clarity with high-end mentorship to elevate your professional trajectory.
+                        </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-xl font-bold text-lg shadow-xl shadow-primary/10 hover:bg-primary-container transition-all active:scale-95">
+                                Get Started
+                            </button>
+<button class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-xl font-bold text-lg hover:opacity-90 transition-all">
+                                Browse Catalog
+                            </button>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-square rounded-[2rem] overflow-hidden rotate-3 shadow-2xl relative">
+<img alt="Student learning" class="w-full h-full object-cover" data-alt="Modern bright study space with a focused young professional working on a high-end laptop with architectural sketches and books nearby" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCti1ssroxXMKm6K_BjPuWzbZKW8SZL2o8dcDZ2TVyu-IhKXHJ8CXGlJ21Hj_iX3tbL42aktv_K1fgYXaL8dPjmChXWtVKYFDyMw8uIZWu_s99n6vYEmgKk9ZtfrtqbcLxpUjwVWfvDwpISnUNsdOH6j-XkrrLC_D3mQPq329D1WVMQ7YcTlGRrPdUC8wC0yY702gLh4vheS7Z6MXiQ14_fBCrllKy3BxE1u049CNmGCclZOXm48fOsJ5OEvnGoHdClHe6GMs4BHDsd"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent"></div>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-surface-container-lowest p-6 rounded-2xl shadow-xl max-w-[200px] -rotate-3 border border-outline-variant/10">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-on-surface">4.9/5.0</span>
+</div>
+<p class="text-xs text-on-surface-variant font-medium">Rated by 2,000+ global scholars</p>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-surface-container-low py-20 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+<div>
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight text-primary">Featured Courses</h2>
+<p class="text-on-surface-variant mt-2 max-w-md">Curated learning paths designed for the modern intellectual elite.</p>
+</div>
+<a class="text-primary font-bold flex items-center gap-2 group" href="#">
+                        View All Courses 
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group bg-surface-container-lowest rounded-2xl overflow-hidden hover:shadow-[0_20px_40px_rgba(25,28,30,0.06)] transition-all duration-500">
+<div class="aspect-[16/10] overflow-hidden">
+<img alt="Web Development" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Clean minimalist workspace with coding editor on screen, soft ambient desk lighting, and professional atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa9mn3j3wNlz6qzslP8Uj9UJxmjjU7qBYByZE-D-Whv5T_vZY0FlpqQkwPELyVWer0TJxQF3aAIj34Q7A1hLdliao7IwQDVRbcLnM32-SUETmvgrd8q5tiIxbyJ62NfttJhIe52dcrY5k-rCoCs2dUH4eEj4UV2yN8hXJx4etOqO9BQPLvv4kh6Q7gitQoE25Hhqe1z79H_ssvm8zw0GNGYy_z_40UfjsmxPhhofK3Y9Ux7LU-ajgkfbsY1dCQWuRGjQ14DFdwa8bE"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline text-2xl font-bold text-primary leading-tight">Web Development Masterclass</h3>
+<span class="bg-primary-fixed text-on-primary-fixed-variant px-3 py-1 rounded-full text-xs font-bold">$199</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Master the architecture of the modern web with an editorial focus on clean, scalable code.</p>
+<button class="w-full py-3 rounded-xl border border-outline-variant hover:bg-primary hover:text-on-primary hover:border-primary transition-all font-bold">Enroll Now</button>
+</div>
+</div>
+<div class="group bg-surface-container-lowest rounded-2xl overflow-hidden hover:shadow-[0_20px_40px_rgba(25,28,30,0.06)] transition-all duration-500">
+<div class="aspect-[16/10] overflow-hidden">
+<img alt="Digital Marketing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Abstract composition of colorful data charts and digital analytics on a sleek modern tablet screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyWJl75x8qR3IHAPVzaWleVYthmCu1cIwkzXlIfMpPqwIPglib7LMV9TTLLAZ9Qvb3jaCEWoqm9bq7EZXhmStWYikWeIbVywru8OlPVBUnazgF8MRDdaOcgoAL81QzvHxe5l4ch3umJz_84K-bDQoZJrxjz-0umM66IYkBIpw8mLxdIPMbTOW9nc18FVLPxdCXVL1fq54oL1g9h7wyXrUAKpiRjUPsZ8TBSZpmMWQOpNXZGG_4IQUEz07FGGHisKZQXwctSLxBbHet"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline text-2xl font-bold text-primary leading-tight">Digital Marketing 101</h3>
+<span class="bg-primary-fixed text-on-primary-fixed-variant px-3 py-1 rounded-full text-xs font-bold">$149</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Strategize and execute high-impact campaigns using advanced analytical frameworks.</p>
+<button class="w-full py-3 rounded-xl border border-outline-variant hover:bg-primary hover:text-on-primary hover:border-primary transition-all font-bold">Enroll Now</button>
+</div>
+</div>
+<div class="group bg-surface-container-lowest rounded-2xl overflow-hidden hover:shadow-[0_20px_40px_rgba(25,28,30,0.06)] transition-all duration-500">
+<div class="aspect-[16/10] overflow-hidden">
+<img alt="Creative Writing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vintage typewriter on a dark wooden desk with soft warm lamp light and scattered paper sheets" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAIzwcdlvoRYdicekvjy_Ky9MKe8Xb7vh_5mHzYuwxQG_dDJT_iXTeDzXQ4rKotemH_Zu0yn9NRoOB4_Rbl60tmVGhYb4b1-Q5_D_SMqmC-cZ8uqaALBEHovbAqgaATpdoLa0MyKsSPr2YFv64Eb_4jyukfpTGd6-NvwA3Vk2_bj_86DxsKC9cpmMUnNmvxTuigihjnXaQ-DaDifr_WW6Bax-CECxk6q8cBI1_dXccJllydRmx2EcceoeVRy_URQedIQncNvpxHzxG"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline text-2xl font-bold text-primary leading-tight">Creative Writing for Beginners</h3>
+<span class="bg-primary-fixed text-on-primary-fixed-variant px-3 py-1 rounded-full text-xs font-bold">$129</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Unleash your narrative voice through structured workshop sessions and peer feedback.</p>
+<button class="w-full py-3 rounded-xl border border-outline-variant hover:bg-primary hover:text-on-primary hover:border-primary transition-all font-bold">Enroll Now</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-6 max-w-7xl mx-auto">
+<div class="bg-primary rounded-[2.5rem] p-12 md:p-20 relative overflow-hidden text-center md:text-left">
+<div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-12">
+<div class="max-w-2xl">
+<h2 class="font-headline text-4xl md:text-6xl font-black text-on-primary tracking-tighter mb-6 leading-tight">Ready to start your journey?</h2>
+<p class="text-primary-fixed text-lg md:text-xl opacity-90 mb-0">Join 50,000+ students already learning on Scholarly Horizon.</p>
+</div>
+<button class="whitespace-nowrap bg-on-primary text-primary px-10 py-5 rounded-xl font-black text-xl hover:bg-primary-fixed transition-all active:scale-95">
+                        Claim Your Spot
+                    </button>
+</div>
+<div class="absolute -right-20 -bottom-20 w-80 h-80 bg-primary-container rounded-full blur-3xl opacity-50"></div>
+<div class="absolute -left-20 -top-20 w-60 h-60 bg-inverse-primary rounded-full blur-3xl opacity-20"></div>
+</div>
+</section>
+</main>
+<footer class="bg-[#f2f4f6] dark:bg-[#191c1e] w-full">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 w-full max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#00435a] dark:text-[#8dcff2]">school</span>
+<span class="text-xl font-bold text-[#00435a] dark:text-[#8dcff2] font-headline">Scholarly Horizon</span>
+</div>
+<p class="font-['Inter'] text-sm tracking-wide text-[#191c1e]/60 dark:text-[#e1e3e5]/60 max-w-xs text-center md:text-left">
+                    Refining the digital learning experience through the lens of an academic atelier.
+                </p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-['Inter'] text-sm tracking-wide text-[#191c1e]/60 dark:text-[#e1e3e5]/60 hover:text-[#00435a] dark:hover:text-[#8dcff2] underline decoration-[#c1e8ff] decoration-2 transition-all" href="#">Home</a>
+<a class="font-['Inter'] text-sm tracking-wide text-[#191c1e]/60 dark:text-[#e1e3e5]/60 hover:text-[#00435a] dark:hover:text-[#8dcff2] transition-all" href="#">Courses</a>
+<a class="font-['Inter'] text-sm tracking-wide text-[#191c1e]/60 dark:text-[#e1e3e5]/60 hover:text-[#00435a] dark:hover:text-[#8dcff2] transition-all" href="#">Instructors</a>
+<a class="font-['Inter'] text-sm tracking-wide text-[#191c1e]/60 dark:text-[#e1e3e5]/60 hover:text-[#00435a] dark:hover:text-[#8dcff2] transition-all" href="#">Privacy Policy</a>
+<a class="font-['Inter'] text-sm tracking-wide text-[#191c1e]/60 dark:text-[#e1e3e5]/60 hover:text-[#00435a] dark:hover:text-[#8dcff2] transition-all" href="#">Contact</a>
+</div>
+</div>
+<div class="px-12 pb-12 text-center">
+<p class="font-['Inter'] text-xs tracking-wide text-[#191c1e]/40 dark:text-[#e1e3e5]/40 uppercase tracking-widest">
+                © 2024 The Scholarly Horizon. An Academic Atelier Production.
+            </p>
+</div>
+</footer>
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-surface/80 backdrop-blur-xl border-t border-outline-variant/10 px-8 py-4 flex justify-between items-center z-50">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">auto_stories</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Courses</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Contact</span>
+</a>
+</nav>
+</body></html>
